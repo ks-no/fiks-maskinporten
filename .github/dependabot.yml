@@ -27,6 +27,10 @@ updates:
     timezone: Europe/Oslo
   open-pull-requests-limit: 15
 - package-ecosystem: "github-actions"
+  groups:
+    codeql-actions:
+      patterns:
+      - "github/codeql-action"
   directory: "/"
   schedule:
     # Check for updates to GitHub Actions every week
