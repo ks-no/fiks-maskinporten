@@ -30,7 +30,7 @@ updates:
   groups:
     codeql-actions:
       patterns:
-      - "github/codeql-action"
+      - "github/codeql-action/*"
   directory: "/"
   schedule:
     # Check for updates to GitHub Actions every week
