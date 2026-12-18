@@ -41,7 +41,7 @@
         <!-- Remove override after 3.6.1 is released. -->
         <maven-surefire-plugin.version>3.5.6</maven-surefire-plugin.version>
 
-        <nimbus-jose-jwt.version>10.11</nimbus-jose-jwt.version>
+        <nimbus-jose-jwt.version>10.11.1</nimbus-jose-jwt.version>
         <virksomhetssertifikat.version>4.1.1</virksomhetssertifikat.version>
         <expiringmap.version>0.5.11</expiringmap.version>
         <mockserver.version>5.15.0</mockserver.version>
@@ -50,7 +50,7 @@
         <apache-httpcore.version>5.5.1</apache-httpcore.version>
 
     
-        <apache-httpclient.version>5.6.6</apache-httpclient.version>
+        <apache-httpclient.version>5.7</apache-httpclient.version>
 
         <oauth2-oidc-sdk.version>11.39.1</oauth2-oidc-sdk.version>
        
